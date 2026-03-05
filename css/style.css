@@ -137,7 +137,7 @@ html {
 }
 
 .about {
-    padding: 120px 80px;
+    padding: 80px 80px;
     background-color: rgb(90, 77, 7);
 }
 
@@ -220,7 +220,7 @@ html {
 }
 
 .menu {
-    padding: 120px 80px;
+    padding: 10px 80px;
     background-color: #604d08;
     text-align: center;
 }
@@ -300,7 +300,7 @@ html {
 }
 
 .gallery {
-    padding: 120px 80px;
+    padding: 10px 80px;
     background-color: #5f4c09;
     text-align: center;
 }
@@ -412,7 +412,7 @@ html {
 
 .reservation p {
     color: #ccc;
-    margin-bottom: 50px;
+    margin-bottom: 20px;
 }
 
 #reservation-form
@@ -479,7 +479,7 @@ html {
     justify-content: space-between;
     gap: 60px;
     max-width: 1200px;
-    margin-top: 0px; /* Reduced top margin to create a more cohesive flow from the previous section */
+    margin-top: 20px; /* Reduced top margin to create a more cohesive flow from the previous section */
     flex-wrap: wrap;
     margin-bottom: 0px; /* Added bottom margin for better spacing from footer */
 }
