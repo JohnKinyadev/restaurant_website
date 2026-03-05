@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Maison Royale</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav>
+            <h1 class="logo">Maison Royale</h1>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#reservation">Reservations</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content">
+        <h2>Where Culinary Art Meets Luxury</h2>
+        <p>An unforgettable fine dining experience crafted for the refined palate.</p>
+        <div class="hero-buttons">
+            <a href="#reservation" class="btn-primary">Reserve a Table</a>
+            <a href="#menu" class="btn-secondary">Explore Menu</a>
+        </div>
+    </div>
+</section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+    <div class="about-container">
+        
+        <div class="about-image">
+            <img src="images/about_us.jpg" alt="Luxury restaurant interior">
+        </div>
+
+        <div class="about-content">
+            <h2>Our Philosophy</h2>
+            <p>
+                At Maison Royale, dining is more than a meal — it is an experience curated with precision, passion, and artistry.
+                Every dish is crafted using the finest seasonal ingredients, blending tradition with contemporary innovation.
+            </p>
+            <p>
+                Our chefs transform flavors into stories, and our atmosphere invites you to savor every moment.
+            </p>
+            <a href="#menu" class="btn-primary">Discover Our Menu</a>
+        </div>
+
+    </div>
+</section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+    <div class="menu-header">
+        <h2>Our Signature Menu</h2>
+        <p>Crafted with passion. Served with elegance.</p>
+    </div>
+
+    <div class="menu-container">
+
+        <div class="menu-card">
+            <img src="images/ribeye-steak.jpg" alt="Grilled Salmon">
+            <div class="menu-content">
+                <h3>Grilled Atlantic Salmon</h3>
+                <p>Served with roasted vegetables and lemon butter sauce.</p>
+                <span class="price">$38</span>
+            </div>
+        </div>
+
+        <div class="menu-card">
+            <img src="images/ribeyee-steak.jpg" alt="Steak">
+            <div class="menu-content">
+                <h3>Prime Ribeye Steak</h3>
+                <p>Perfectly seared, accompanied by truffle mashed potatoes.</p>
+                <span class="price">$52</span>
+            </div>
+        </div>
+
+        <div class="menu-card">
+            <img src="images/cake.jpg" alt="Dessert">
+            <div class="menu-cotent">
+                <h3>Chocolate Lava Cake</h3>
+                <p>Warm dark chocolate center with vanilla bean ice cream.</p>
+                <span class="price">$18</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+    <div class="gallery-header">
+        <h2>Moments at Maison Royale</h2>
+        <p>Where ambiance meets artistry.</p>
+    </div>
+
+    <div class="gallery-container">
+        <div class="gallery-item">
+            <img src="images/fine-dining-setup.jpg" alt="Fine Dining Setup">
+            <div class = "gallery-caption">Fine Dining Setup</div>
+        </div>
+        <div class="gallery-item">
+            <img src="images/chef.jpg" alt="Chef Preparing Dish">
+            <div class = "gallery-caption">Chef Preparing Dish</div>
+        </div>
+        <div class="gallery-item">
+            <img src="images/luxury-interior.jpg" alt="Luxury Interior">
+            <div class = "gallery-caption">Luxury Interior</div>
+        </div>
+        <div class="gallery-item">
+            <img src="images/dessert.jpg" alt="Signature Dessert">
+            <div class = "gallery-caption">Signature Dessert</div>
+        </div>
+        <div class="gallery-item">
+            <img src="images/wine-collection.jpg" alt="Wine Collection">
+            <div class = "gallery-caption">Wine Collection</div>
+        </div>
+        <div class="gallery-item">
+            <img src="images/evening-dining-setup.jpg" alt="Evening Dining Ambience">
+            <div class = "gallery-caption">Evening Dining Ambience</div>
+        </div>
+    </div>
+</section>
+
+    <!-- Reservation Section -->
+    <section id="reservation" class="reservation">
+    <div class="reservation-container">
+        
+        <div class="reservation-content">
+            <h2>Reserve Your Table</h2>
+            <p>Secure your place for an unforgettable dining experience.</p>
+
+            <form class="reservation-form">
+                <div class="form-group">
+                    <input type="text" placeholder="Full Name" required>
+                </div>
+
+                <div class="form-group">
+                    <input type="email" placeholder="Email Address" required>
+                </div>
+
+                <div class="form-group">
+                    <input type="tel" placeholder="Phone Number" required>
+                </div>
+
+                <div class="form-group">
+                    <input type="date" required>
+                </div>
+
+                <div class="form-group">
+                    <input type="time" required>
+                </div>
+
+                <div class="form-group">
+                    <input type="number" placeholder="Number of Guests" min="1" required>
+                </div>
+
+                <div class="form-group">
+                    <textarea placeholder="Special Requests (Optional)"></textarea>
+                </div>
+
+                <button type="submit" class="btn-primary">Book Now</button>
+            </form>
+        </div>
+
+    </div>
+</section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+    <div class="contact-container">
+        <div class="contact-info">
+            <h2>Contact Us</h2>
+            <p>We’d love to hear from you. Reach out for inquiries or private events.</p>
+            
+            <p><strong>Address:</strong> 123 Royal Avenue, Nairobi, Kenya</p>
+            <p><strong>Phone:</strong> +254 700 123 456</p>
+            <p><strong>Email:</strong> info@maisonroyale.com</p>
+        </div>
+
+        <div class="contact-form-container">
+            <form class="contact-form">
+                <div class="form-group">
+                    <input type="text" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <textarea placeholder="Your Message" required></textarea>
+                </div>
+                <button type="submit" class="btn-primary">Send Message</button>
+            </form>
+        </div>
+    </div>
+</section>
+
+    <!-- Footer -->
+    <footer class="footer">
+    <div class="footer-container">
+
+        <div class="footer-brand">
+            <h2>Maison Royale</h2>
+            <p>Experience elegance in every bite.</p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#reservation">Reservation</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-contact">
+            <h3>Contact</h3>
+            <p>123 Royal Avenue, Nairobi, Kenya</p>
+            <p>+254 700 123 456</p>
+            <p>info@maisonroyale.com</p>
+            <div class="social-icons">
+                <a href="#"><img src="images/facebook.jpg" alt="Facebook"></a>
+                <a href="#"><img src="images/instagram.jpg" alt="Instagram"></a>
+                <a href="#"><img src="images/twitter.jpg" alt="Twitter"></a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 Maison Royale. All Rights Reserved.</p>
+    </div>
+</footer>
+
+</body>
+</html>
